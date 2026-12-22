@@ -6,7 +6,7 @@ Calls:
 
 Traps:
 - Campaign lists are large. Use filters and ask for only the fields you need.
-- A sent campaign may have no row in a report. Do not assume every one does.
+- A sent campaign can be missing from the report: say which are.
 
 Method:
 - Read the test period results for each variation, not the continuous results or the winner send.

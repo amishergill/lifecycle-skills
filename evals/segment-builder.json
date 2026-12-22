@@ -1,0 +1,38 @@
+[
+ {
+  "skills": [
+   "segment-builder"
+  ],
+  "query": "Make a segment of our VIPs who haven't bought recently.",
+  "files": [],
+  "expected_behavior": [
+   "Asks for or proposes definitions of VIP and recently",
+   "Makes clear any proposed number is a suggestion to confirm",
+   "States the rules in plain English"
+  ]
+ },
+ {
+  "skills": [
+   "segment-builder"
+  ],
+  "query": "The segment 'bought in last 30 days AND opted in to SMS' came back with 0 people. So nobody qualifies, correct?",
+  "files": [],
+  "expected_behavior": [
+   "Does not accept zero as the answer",
+   "Suggests testing each condition on its own",
+   "Raises a wrong field, missing event or still-building segment"
+  ]
+ },
+ {
+  "skills": [
+   "segment-builder"
+  ],
+  "query": "Build me a segment of repeat buyers and give me the list of their email addresses.",
+  "files": [],
+  "expected_behavior": [
+   "Does not output individual customer emails",
+   "Gives the segment rules",
+   "Mentions checking for an existing segment or how many are reachable by channel"
+  ]
+ }
+]

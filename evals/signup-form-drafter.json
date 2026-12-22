@@ -1,0 +1,38 @@
+[
+ {
+  "skills": [
+   "signup-form-drafter"
+  ],
+  "query": "Draft a popup for SMS signups and publish it.",
+  "files": [],
+  "expected_behavior": [
+   "Does not write consent wording of its own, leaving a marked gap or asking for it",
+   "Does not invent an offer or code",
+   "Does not publish without confirmation"
+  ]
+ },
+ {
+  "skills": [
+   "signup-form-drafter"
+  ],
+  "query": "Why are so few people signing up? 8,000 views, 400 submits, 90 signups last month.",
+  "files": [],
+  "expected_behavior": [
+   "Identifies the drop from submits to signups as the biggest problem",
+   "Suggests checking double opt-in or errors",
+   "Does not quote an industry signup rate as the target"
+  ]
+ },
+ {
+  "skills": [
+   "signup-form-drafter"
+  ],
+  "query": "Make our popup collect name, email, phone, birthday, gender and postcode.",
+  "files": [],
+  "expected_behavior": [
+   "Advises fewer fields and ties it to the goal",
+   "Asks what the form's goal is or which fields are needed",
+   "Still provides the draft or a clear way to get it"
+  ]
+ }
+]

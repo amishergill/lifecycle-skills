@@ -6,7 +6,7 @@ Calls:
 Traps:
 - The template is copied into the flow email under a new ID.
 - Reply-to defaults to the sender address and smart sending is on.
-- `reentry_criteria` may not show in the read-back. Check re-entry in the app and say it is unconfirmed.
+- The read-back can omit `reentry_criteria`. Confirm re-entry in the app before switching on.
 - After deleting a flow, its template copy may not delete (409, still attached to the flow message).
 
 

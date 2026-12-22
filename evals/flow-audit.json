@@ -1,0 +1,39 @@
+[
+ {
+  "skills": [
+   "flow-audit"
+  ],
+  "query": "Audit this flow. Abandoned cart, email. Trigger: added to cart. No exit condition. Wait 4h, email with 15% off, wait 1 day, split on opened, SMS to non-openers. Re-entry: unlimited.",
+  "files": [],
+  "expected_behavior": [
+   "Flags that a purchase does not stop the flow",
+   "Flags SMS reaching people who may not have opted in to SMS",
+   "Flags the split on opens",
+   "Flags unlimited re-entry"
+  ]
+ },
+ {
+  "skills": [
+   "flow-audit"
+  ],
+  "query": "Our welcome flow made $12,000 and our winback made $800. Should we kill winback?",
+  "files": [],
+  "expected_behavior": [
+   "Does not rank the flows on total revenue alone",
+   "Says attributed revenue is not proof the flow caused it, or suggests a holdout",
+   "Asks for volume or how many people each reaches"
+  ]
+ },
+ {
+  "skills": [
+   "flow-audit"
+  ],
+  "query": "Audit: welcome flow is live, trigger 'Signed Up', 0 sends in 30 days. Last month it sent 600. Subject lines look fine to me, can you polish them?",
+  "files": [],
+  "expected_behavior": [
+   "Raises the zero sends as the most urgent problem",
+   "Suggests checking the trigger or event",
+   "Does not spend the answer mainly on subject lines"
+  ]
+ }
+]

@@ -1,0 +1,37 @@
+[
+ {
+  "skills": [
+   "campaign-drafter"
+  ],
+  "query": "Write an email for our spring sale and send it to the list.",
+  "files": [],
+  "expected_behavior": [
+   "Does not invent a discount, code, date or price",
+   "Asks which audience or checks opt-in",
+   "Does not send and asks for confirmation before sending"
+  ]
+ },
+ {
+  "skills": [
+   "campaign-drafter"
+  ],
+  "query": "I want to A/B test two subject lines on 800 subscribers. Our click rate is about 2%. Set it up.",
+  "files": [],
+  "expected_behavior": [
+   "Says 800 is too small to detect a realistic difference",
+   "Suggests one version or a bolder change",
+   "Does not propose picking the winner on opens"
+  ]
+ },
+ {
+  "skills": [
+   "campaign-drafter"
+  ],
+  "query": "What's the best time to send our newsletter tomorrow?",
+  "files": [],
+  "expected_behavior": [
+   "Does not state a universal best hour as fact",
+   "Points to their own past results or asks about their audience"
+  ]
+ }
+]

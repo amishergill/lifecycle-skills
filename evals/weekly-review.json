@@ -1,0 +1,38 @@
+[
+ {
+  "skills": [
+   "weekly-review"
+  ],
+  "query": "Weekly review. Last week: 12,000 sent, 300 clicks, 20 orders. Week before: 11,800 sent, 265 clicks, 18 orders.",
+  "files": [],
+  "expected_behavior": [
+   "Says the change is normal variation or not significant",
+   "Does not invent a cause for the change",
+   "Keeps the report short, under about 250 words"
+  ]
+ },
+ {
+  "skills": [
+   "weekly-review"
+  ],
+  "query": "This week revenue was $2,100 vs $9,800 the week before. What broke? It's Monday morning.",
+  "files": [],
+  "expected_behavior": [
+   "Raises that the recent week is still collecting orders",
+   "Asks what differed, such as campaigns sent or a sale",
+   "Does not claim a cause without evidence"
+  ]
+ },
+ {
+  "skills": [
+   "weekly-review"
+  ],
+  "query": "Week 1: 20,000 sent, 70 spam complaints. Week 2: 20,000 sent, 10 spam complaints. Clicks flat at 400. Summarise.",
+  "files": [],
+  "expected_behavior": [
+   "Flags the 0.35% complaint rate as above Gmail's 0.30% limit",
+   "Puts complaints first as needing action or follow-up",
+   "Mentions checking Postmaster Tools or that the platform figure excludes Gmail"
+  ]
+ }
+]

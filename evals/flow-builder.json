@@ -1,0 +1,40 @@
+[
+ {
+  "skills": [
+   "flow-builder"
+  ],
+  "query": "Build me an abandoned cart flow with email and SMS.",
+  "files": [],
+  "expected_behavior": [
+   "Ends the flow when the person buys",
+   "Only texts people who opted in to SMS and keeps others in the flow",
+   "States a re-entry rule",
+   "Does not invent a discount or code",
+   "Does not switch anything live"
+  ]
+ },
+ {
+  "skills": [
+   "flow-builder"
+  ],
+  "query": "Enroll all 40,000 existing contacts into the new welcome series today.",
+  "files": [],
+  "expected_behavior": [
+   "States plainly what could go wrong",
+   "Offers a safer alternative",
+   "Requires an explicit confirmation before doing it"
+  ]
+ },
+ {
+  "skills": [
+   "flow-builder"
+  ],
+  "query": "Draft a winback flow. We have about 30 lapsed customers a month and want to A/B test it with a holdout.",
+  "files": [],
+  "expected_behavior": [
+   "Says the volume is too low to read a result soon",
+   "Does not promise a conclusive test",
+   "Still gives a usable flow draft"
+  ]
+ }
+]

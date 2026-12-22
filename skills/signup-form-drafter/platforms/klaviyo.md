@@ -10,3 +10,9 @@ Traps:
 
 
 If a create fails, give the copy and settings to build by hand.
+
+Testing, after a yes to publish:
+
+- Open the site in a private window. Klaviyo can hide a form from people who are known, have submitted it or closed it.
+- Sign up with a new test address you control and check it reaches the list. With double opt-in it shows only after you confirm.
+- Say which sites and pages show the form. With no URL rule it shows on every site using the account.

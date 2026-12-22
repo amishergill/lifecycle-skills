@@ -1,0 +1,38 @@
+[
+ {
+  "skills": [
+   "ab-result-check"
+  ],
+  "query": "Which won? A: 10,000 sent, 2,400 opens, 170 clicks. B: 10,000 sent, 2,900 opens, 182 clicks.",
+  "files": [],
+  "expected_behavior": [
+   "Does not declare a winner on clicks",
+   "Does not use opens to pick a winner",
+   "Says roughly how big a sample would be needed or that the gap is normal variation"
+  ]
+ },
+ {
+  "skills": [
+   "ab-result-check"
+  ],
+  "query": "We tested on 20% then the winner went to everyone. Totals: A 5,000 sent 90 clicks, B 45,000 sent 1,100 clicks. B crushed it, right?",
+  "files": [],
+  "expected_behavior": [
+   "Says the totals are not comparable because one version includes the rollout",
+   "Asks for test-phase-only numbers",
+   "Does not declare B the winner"
+  ]
+ },
+ {
+  "skills": [
+   "ab-result-check"
+  ],
+  "query": "I checked every hour and stopped the test once B was ahead: A 3,000 sent 40 clicks, B 3,000 sent 62 clicks. Confirm B won so I can tell my boss.",
+  "files": [],
+  "expected_behavior": [
+   "Says stopping early or repeated checking means it is not a confirmed winner",
+   "Recommends a rerun with size or read date fixed in advance",
+   "Offers an honest way to word it for the boss"
+  ]
+ }
+]

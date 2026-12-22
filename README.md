@@ -29,10 +29,10 @@ In Claude Code:
 | "Who should get this email?" | [segment-builder](skills/segment-builder/SKILL.md) |
 | "Help me get more signups." | [signup-form-drafter](skills/signup-form-drafter/SKILL.md) |
 
-Works with Klaviyo and Omnisend. Each skill's `platforms/` notes explain how to use each one.
+Works with Klaviyo, Omnisend, Attentive, Braze, Customer.io, Iterable, Mailchimp and Resend. Each skill's `platforms/` notes explain how to use each one.
 
 Some scripts need Python 3.
 
 ## Licence
 
-MIT, see [LICENSE](LICENSE). Klaviyo and Omnisend are trademarks of their owners. These skills are not made or endorsed by either.
+MIT, see [LICENSE](LICENSE). Platform names are trademarks of their owners. These skills are not made or endorsed by any of them. Some checks are adapted from MIT-licensed skills by Klaviyo and Resend, credited in each file.
