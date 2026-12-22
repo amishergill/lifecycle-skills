@@ -1,0 +1,13 @@
+name: check
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  scripts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 skills/ab-result-check/scripts/ab_check.py --selftest
+      - run: python3 skills/weekly-review/scripts/ab_check.py --selftest
+      - run: python3 skills/campaign-drafter/scripts/plan_size.py --selftest
+      - run: cmp skills/ab-result-check/scripts/ab_check.py skills/weekly-review/scripts/ab_check.py

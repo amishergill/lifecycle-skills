@@ -1,0 +1,12 @@
+{
+  "name": "lifecycle-skills",
+  "owner": { "name": "iyuda" },
+  "description": "Open source lifecycle marketing skills from iyuda.",
+  "plugins": [
+    {
+      "name": "lifecycle-skills",
+      "source": "./",
+      "description": "Lifecycle marketing skills for ecommerce email and SMS teams, for Klaviyo and Omnisend."
+    }
+  ]
+}
